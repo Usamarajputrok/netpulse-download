@@ -18,7 +18,7 @@ A network monitor, firewall and VPN client for Windows, in one simple app.
 
 ## Features
 
-| | |
+| Page | What it does |
 |---|---|
 | 📈 **Traffic** | See which app uses your internet, which server it talks to and in which country. Live speeds, a graph you can zoom, and history up to one year. |
 | 🛡️ **Firewall** | Block an app with one click, incoming or outgoing. Get asked about new apps, keep separate block lists as profiles, or block everything at once. |
@@ -27,7 +27,7 @@ A network monitor, firewall and VPN client for Windows, in one simple app.
 | 🔔 **Alerts** | Know when a new app goes online, an app changes, DNS or proxy settings change, or your data plan runs low. |
 | 📱 **Devices** | See who is on your network and get told when a new device joins. |
 | 🖥️ **System** | Processor, memory, graphics and storage. End running apps and turn off background tasks. |
-| 🌍 **15 languages** | English, Urdu, Hindi, Arabic, Bengali, Chinese, Spanish, French, German, Portuguese, Russian, Turkish, Indonesian, Japanese and Korean. |
+| 🌍 **Languages** | 15 languages: English, Urdu, Hindi, Arabic, Bengali, Chinese, Spanish, French, German, Portuguese, Russian, Turkish, Indonesian, Japanese and Korean. |
 
 Also included: light and dark look, monthly data limit, CSV export, a VirusTotal check, private mode and automatic updates.
 
